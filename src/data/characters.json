@@ -1,0 +1,94 @@
+{
+  "characters": [
+    {
+      "id": "sandra",
+      "name": "Sandra",
+      "department": "Design",
+      "trait": "Too many browser tabs",
+      "currentState": {
+        "tabCount": 52,
+        "chromeRAM": "8GB",
+        "status": "says it's under control"
+      },
+      "sonnyRelationship": "Concerned — 'We're still checking on Sandra'",
+      "lastAppeared": "Vol. 7",
+      "futurePossibilities": [
+        "Chrome crash",
+        "Hits 60 tabs",
+        "Teaches others her 'system'"
+      ]
+    },
+    {
+      "id": "todd",
+      "name": "Todd",
+      "department": "Accounting",
+      "trait": "Got automated, kept getting promoted",
+      "currentState": {
+        "title": "VP of Strategic Operations",
+        "hasDirectReport": true,
+        "understandsJob": false
+      },
+      "sonnyRelationship": "Concern — 'We should definitely check on Todd'",
+      "lastAppeared": "Vol. 7",
+      "futurePossibilities": [
+        "Team grows",
+        "Another promotion",
+        "Someone explains his job"
+      ]
+    },
+    {
+      "id": "mike",
+      "name": "Mike",
+      "department": "Engineering",
+      "trait": "Suspicious of working automation",
+      "currentState": {
+        "workflowDaysRunning": 7,
+        "trustLevel": "thinking about trusting it"
+      },
+      "sonnyRelationship": "Cautiously proud — 'Small, paranoid progress'",
+      "lastAppeared": "Vol. 7",
+      "futurePossibilities": [
+        "Finally trusts it",
+        "Stops checking",
+        "Something breaks, validates paranoia"
+      ]
+    },
+    {
+      "id": "margaret",
+      "name": "Margaret",
+      "department": "Operations",
+      "trait": "Overachiever learning to not optimize",
+      "currentState": {
+        "puzzle": "1500-piece",
+        "approach": "starting from middle",
+        "status": "inefficient, beautiful growth"
+      },
+      "sonnyRelationship": "Understanding — 'Inefficient, beautiful growth'",
+      "lastAppeared": "Vol. 6"
+    },
+    {
+      "id": "sarah",
+      "name": "Sarah",
+      "department": "Marketing",
+      "trait": "Automated reporting, doesn't trust free time",
+      "sonnyRelationship": "Sympathy — 'Sarah, thinking is hard'",
+      "lastAppeared": "Vol. 2"
+    },
+    {
+      "id": "dave",
+      "name": "Dave",
+      "trait": "Documented everything, realized he was wrong",
+      "sonnyRelationship": "Sympathy — 'Painful, expensive growth'",
+      "lastAppeared": "Vol. 2"
+    },
+    {
+      "id": "greg",
+      "name": "Greg",
+      "department": "Sales",
+      "trait": "Benefits from systems he doesn't understand",
+      "sonnyRelationship": "Amusement — 'Welcome to six years ago'",
+      "lastAppeared": "Vol. 4"
+    }
+  ]
+}
+

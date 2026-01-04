@@ -1,0 +1,42 @@
+{
+  "structure": [
+    {"position": 1, "type": "INTRO"},
+    {"position": 2, "type": "STATIONID"},
+    {"position": 3, "type": "BUMPER"},
+    {"position": 4, "type": "PAINPOINT"},
+    {"position": 5, "type": "STATIONID"},
+    {"position": 6, "type": "BUMPER"},
+    {"position": 7, "type": "TESTIMONIAL"},
+    {"position": 8, "type": "STATIONID"},
+    {"position": 9, "type": "DEDICATION"},
+    {"position": 10, "type": "BUMPER"},
+    {"position": 11, "type": "PAINPOINT"},
+    {"position": 12, "type": "STATIONID"},
+    {"position": 13, "type": "RECURRING"},
+    {"position": 14, "type": "BUMPER"},
+    {"position": 15, "type": "MOCKAD"},
+    {"position": 16, "type": "STATIONID"},
+    {"position": 17, "type": "TESTIMONIAL"},
+    {"position": 18, "type": "BUMPER"},
+    {"position": 19, "type": "PAINPOINT"},
+    {"position": 20, "type": "STATIONID"},
+    {"position": 21, "type": "TESTIMONIAL"},
+    {"position": 22, "type": "BUMPER"},
+    {"position": 23, "type": "RECURRING"},
+    {"position": 24, "type": "STATIONID"},
+    {"position": 25, "type": "BUMPER"},
+    {"position": 26, "type": "MOCKAD"},
+    {"position": 27, "type": "TESTIMONIAL"},
+    {"position": 28, "type": "BUMPER"},
+    {"position": 29, "type": "EXISTENTIAL"},
+    {"position": 30, "type": "OUTRO"}
+  ],
+  "pacingRules": [
+    "Never two pain points back-to-back",
+    "Station IDs spread evenly (every ~5 drops)",
+    "Bumpers are breathers between heavy drops",
+    "Recurring segments at 1/3 and 2/3 through",
+    "Dedications come after pain points"
+  ]
+}
+

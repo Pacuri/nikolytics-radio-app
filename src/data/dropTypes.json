@@ -1,0 +1,74 @@
+{
+  "INTRO": {
+    "description": "Opens the episode, sets theme",
+    "wordCount": "60-100",
+    "getSongs": true,
+    "hasArtistCallout": true,
+    "template": "You're listening to Nikolytics Radio. I'm Sonny Nix... [pause] [Volume milestone]. [Geographic callback or growth note]... [mischievously] [Observation about returning listeners]... [sighs] Here it's always 3 AM. Same problems, better jazz. Let's get into it. [Artist] — starting us off."
+  },
+  "STATIONID": {
+    "description": "Quick station identification",
+    "wordCount": "10-20",
+    "getSongs": true,
+    "hasArtistCallout": false,
+    "template": "Nikolytics Radio... [mischievously] [Observation or joke]... [pause] [whispers] [Punchline]."
+  },
+  "BUMPER": {
+    "description": "Short breather between drops",
+    "wordCount": "15-30",
+    "getSongs": true,
+    "hasArtistCallout": false,
+    "template": "[mischievously] [Short observation about listener behavior]... [pause] [whispers] [Tag]."
+  },
+  "PAINPOINT": {
+    "description": "Business/founder pain with weight",
+    "wordCount": "50-80",
+    "getSongs": true,
+    "hasArtistCallout": true,
+    "template": "[Setup — describe the situation]... [pause] [sighs] [Add the weight]... [The sorrowful observation]... [pause] [whispers] [The gut punch]. [Artist] — [connection]."
+  },
+  "TESTIMONIAL": {
+    "description": "Character check-in or listener letter",
+    "wordCount": "40-70",
+    "getSongs": true,
+    "hasArtistCallout": true,
+    "template": "[excited] [Ironic intro]... [Paraphrase what they said]... [mischievously] [Sonny's reaction]... [pause] [whispers] [The aside or concern]. [Artist] — for [Name]."
+  },
+  "RECURRING": {
+    "description": "Traffic/weather style reports",
+    "wordCount": "50-80",
+    "getSongs": true,
+    "hasArtistCallout": true,
+    "variants": ["INBOX", "PIPELINE", "OUTREACH", "CALENDAR"],
+    "template": "[Report type] conditions... [pause] [Stats with weight]... [mischievously] [Dark observation]... [pause] [whispers] [Gut punch]... Forecast shows [prediction]. [Artist] — [connection]."
+  },
+  "MOCKAD": {
+    "description": "Fake product/service ad",
+    "wordCount": "60-90",
+    "getSongs": true,
+    "hasArtistCallout": true,
+    "template": "[excited] [Ironic product intro]... [mischievously] [Absurd details]... [pause] [whispers] [Dark punchline]... nikolytics.com. [Artist]."
+  },
+  "DEDICATION": {
+    "description": "Dedicate track to listener type",
+    "wordCount": "40-60",
+    "getSongs": true,
+    "hasArtistCallout": true,
+    "template": "This one goes out to [specific type]... [Their situation]... [pause] [whispers] [The 'too real' part]. [Artist] — for [poetic phrase]."
+  },
+  "EXISTENTIAL": {
+    "description": "Sonny processing something sorrowful",
+    "wordCount": "30-50",
+    "getSongs": true,
+    "hasArtistCallout": true,
+    "template": "[Sorrowful observation]... [pause] [whispers] [The haunting detail]. [Artist] — [for the weight]."
+  },
+  "OUTRO": {
+    "description": "Closes the episode",
+    "wordCount": "80-120",
+    "getSongs": true,
+    "hasArtistCallout": true,
+    "template": "That's all from Nikolytics Radio. I'm Sonny Nix... [pause] Thanks for [understated acknowledgment]... [mischievously] [Tomorrow observation]... [whispers] [Quiet aside]... [pause] [Closing wish]... Goodnight. [Artist] — taking us out."
+  }
+}
+

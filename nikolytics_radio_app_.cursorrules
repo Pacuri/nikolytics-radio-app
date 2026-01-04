@@ -1,0 +1,58 @@
+# Nikolytics Radio Production Suite — Cursor Rules
+
+You are building a desktop production app for Nikolytics Radio, a late-night jazz show.
+
+## Tech Stack
+- Electron + React + Tailwind CSS
+- Node.js backend
+- APIs: Anthropic Claude, ElevenLabs, Google Gemini
+- Local SQLite or JSON for data persistence
+
+## Code Style
+- Functional React components only, no classes
+- Use async/await, never callbacks
+- TypeScript if possible, JSDoc comments if not
+- Tailwind for all styling, no CSS files
+- Use electron-store for secure API key storage
+
+## File Organization
+- `/src/components/` — React UI components
+- `/src/services/` — API integrations
+- `/src/utils/` — Helper functions
+- `/src/data/` — JSON data files
+- `/electron/` — Electron main process
+
+## Key Domain Rules
+1. Sonny Nix is TIRED, not enthusiastic
+2. Valid voice tags: [pause], [mischievously], [whispers], [sighs], [excited] (mock ads only)
+3. Invalid voice tags: [warm], [tired], [sorrowful], [nervous]
+4. No quotation marks in scripts (causes voice switching)
+5. Artist names are FICTIONAL (Billy Vance, not Bill Evans)
+6. 30 drops per episode, specific structure
+7. ALL drops get 2 songs after them (60 songs per episode)
+8. Drops WITH artist callout → songs fade in during callout (2.5s overlap)
+9. Drops WITHOUT artist callout (STATIONID, BUMPER) → songs start after bit ends (no overlap)
+
+## Error Handling
+- Always wrap API calls in try/catch
+- Show user-friendly error messages
+- Log detailed errors to console
+- Retry failed voice generations up to 3 times
+- Gemini QC is OPTIONAL and disabled by default — don't block on it
+
+## Testing
+- Test API connections before full runs
+- Validate RPP files open in Reaper
+- Check audio file durations are read correctly
+
+## UI Principles
+- Dark theme (late-night vibe)
+- Clear progress indicators
+- Allow running individual steps
+- Show detailed logs in collapsible panel
+
+## When Generating Code
+1. Always check if dependencies exist before importing
+2. Create placeholder data files if needed
+3. Test file system operations work on Windows/Mac/Linux
+4. Handle missing music library gracefully

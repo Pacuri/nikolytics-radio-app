@@ -1,0 +1,28 @@
+{
+  "validTags": {
+    "[pause]": "Deliberate dramatic beat before punchline",
+    "[mischievously]": "Dark humor, irony, the glint",
+    "[whispers]": "Gut punches, asides, punchlines",
+    "[sighs]": "Weariness, exhale before observation",
+    "[excited]": "Mock ads ONLY (ironic use)",
+    "[sarcastic]": "Extra dry delivery",
+    "...": "Trailing off, continuation, natural speech"
+  },
+  "invalidTags": [
+    "[warm]",
+    "[tired]",
+    "[sorrowful]",
+    "[nervous]",
+    "[sympathetic]",
+    "[reading]",
+    "[serious]",
+    "[softer]"
+  ],
+  "rules": [
+    "No quotation marks (causes voice switching)",
+    "Paraphrase everything",
+    "Let words carry emotion, not tags",
+    "Write tired sentences, sorrowful observations"
+  ]
+}
+

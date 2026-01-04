@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+/* Nikolytics Radio Production Suite - Late Night Jazz Theme */
+
+/* Theme configuration via CSS variables */
+@theme {
+  /* Midnight color palette */
+  --color-midnight-50: #f0f4f8;
+  --color-midnight-100: #d9e2ec;
+  --color-midnight-200: #bcccdc;
+  --color-midnight-300: #9fb3c8;
+  --color-midnight-400: #829ab1;
+  --color-midnight-500: #627d98;
+  --color-midnight-600: #486581;
+  --color-midnight-700: #334e68;
+  --color-midnight-800: #243b53;
+  --color-midnight-900: #102a43;
+  --color-midnight-950: #0a1929;
+
+  /* Jazz accent colors */
+  --color-jazz-amber: #f59e0b;
+  --color-jazz-gold: #d97706;
+  --color-jazz-copper: #b45309;
+}
+
+/* Base styles */
+body {
+  background-color: var(--color-midnight-950);
+  color: #f3f4f6;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar for that late-night feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--color-midnight-900);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-midnight-700);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-midnight-600);
+}
+
+/* Button components */
+.btn-primary {
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  background-color: var(--color-jazz-amber);
+  color: var(--color-midnight-950);
+  font-weight: 600;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-jazz-gold);
+}
+
+.btn-primary:focus {
+  outline: 2px solid var(--color-jazz-amber);
+  outline-offset: 2px;
+}
+
+.btn-secondary {
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  background-color: var(--color-midnight-800);
+  color: #f3f4f6;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  border: 1px solid var(--color-midnight-700);
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-midnight-700);
+}
+
+/* Card component */
+.card {
+  background-color: var(--color-midnight-900);
+  border: 1px solid var(--color-midnight-800);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+}
+
+/* Input component */
+.input {
+  width: 100%;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+  background-color: var(--color-midnight-800);
+  border: 1px solid var(--color-midnight-700);
+  border-radius: 0.5rem;
+  color: #f3f4f6;
+  transition: border-color 0.2s;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-jazz-amber);
+  box-shadow: 0 0 0 1px var(--color-jazz-amber);
+}
+
+.input::placeholder {
+  color: #6b7280;
+}
+
+/* Step card component */
+.step-card {
+  background-color: var(--color-midnight-900);
+  border: 1px solid var(--color-midnight-800);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.step-card::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 0.25rem;
+  background-color: var(--color-midnight-700);
+}
+
+.step-card.completed::before {
+  background-color: #10b981;
+}
+
+.step-card.in-progress::before {
+  background-color: var(--color-jazz-amber);
+  animation: pulse-glow 2s infinite;
+}
+
+.step-card.needs-review::before {
+  background-color: #eab308;
+}
+
+.step-card.failed::before {
+  background-color: #ef4444;
+}
+
+/* Status indicators */
+.status-dot {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 9999px;
+}
+
+.status-dot.not-started {
+  background-color: #6b7280;
+}
+
+.status-dot.in-progress {
+  background-color: var(--color-jazz-amber);
+  animation: pulse-glow 2s infinite;
+}
+
+.status-dot.completed {
+  background-color: #10b981;
+}
+
+.status-dot.needs-review {
+  background-color: #eab308;
+}
+
+.status-dot.failed {
+  background-color: #ef4444;
+}
+
+/* Glow animation for active states */
+@keyframes pulse-glow {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s infinite;
+}
+
+/* Gradient text for headers */
+.text-gradient {
+  background: linear-gradient(to right, var(--color-jazz-amber), var(--color-jazz-gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Subtle noise texture overlay */
+.noise-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  opacity: 0.03;
+  pointer-events: none;
+}

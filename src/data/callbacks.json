@@ -1,0 +1,55 @@
+{
+  "callbacks": [
+    {
+      "phrase": "Hi mom",
+      "origin": "Vol. 1",
+      "usage": "Station ID, casual aside"
+    },
+    {
+      "phrase": "Nearly banned in 14 countries. We're not.",
+      "origin": "Vol. 2",
+      "usage": "Station ID brag"
+    },
+    {
+      "phrase": "Here it's always 3 AM",
+      "origin": "Vol. 1",
+      "usage": "Intro, station identity"
+    },
+    {
+      "phrase": "Same problems, better jazz",
+      "origin": "Vol. 1",
+      "usage": "Intro, station ID"
+    },
+    {
+      "phrase": "From everyone here. Which is just me.",
+      "origin": "Vol. 1",
+      "usage": "Outro"
+    },
+    {
+      "phrase": "We're going to need a bigger booth",
+      "origin": "Vol. 7",
+      "usage": "Growth callback"
+    },
+    {
+      "phrase": "We hired a translator",
+      "origin": "Vol. 7",
+      "usage": "International growth joke"
+    },
+    {
+      "phrase": "Sandra's at [X] tabs now",
+      "origin": "Vol. 6",
+      "usage": "Character callback (increment each episode)"
+    }
+  ],
+  "geographicListeners": [
+    "Westerville, Ohio",
+    "Kazan, Russia",
+    "Sydney, Australia"
+  ],
+  "currentStats": {
+    "volumes": 7,
+    "subscribers": 99,
+    "continents": 3
+  }
+}
+
